@@ -11,7 +11,7 @@ Personal portfolio for AI evaluation, data quality, science education, and appli
 
 ## Who this is for and what works
 
-Recruiters and reviewers can inspect AI-evaluation case studies, project decisions, and the evidence behind them. The working **live evidence explorer** retrieves public repository metadata; it does not generate an AI answer or assess the correctness of the files it discovers. The separate **Research Scout** is a Python/Gemini research-agent implementation with its live model run still awaiting evidence.
+Recruiters and reviewers can inspect AI-evaluation case studies, project decisions, and the evidence behind them. The working **live evidence explorer** retrieves public repository metadata; it does not generate an AI answer or assess the correctness of the files it discovers. The primary **Research Scout** is a reusable ChatGPT workflow with live GitHub and web research. Its [8 October run](fl-07-chatgpt/runs/2026-10-08-research-brief.md) and [scoped evaluation observations](fl-07-chatgpt/EVAL_RESULTS.md) are available. The earlier Python/Gemini implementation remains an alternative.
 
 ## Reproduce the website
 
@@ -50,7 +50,7 @@ flowchart TD
 
 The browser contains the selection logic and five-minute in-memory cache. GitHub's public API supplies the data; there is no custom backend. A 15-second timeout and readable failure states cover unavailable or incomplete responses. The original static-stack rationale predates this read-only integration; it remains the historical decision record.
 
-The Research Scout follows a separate path: a Python CLI reads four public GitHub artifacts, sends context and the request to Gemini with Google Search grounding, and writes a Markdown brief. See [agent setup and usage](fl-07-agent/README.md). Loading the website does not start that process.
+The primary Research Scout follows a separate path: reusable ChatGPT instructions guide live portfolio reads and primary-source research, then produce a brief with uncertainty and an observed run log. See [agent setup and usage](fl-07-chatgpt/README.md). No external model API key is required. The older Python/Gemini CLI is retained in fl-07-agent/ as an alternative. Loading the website does not start either agent.
 
 ## Evidence, results and limitations
 
@@ -60,7 +60,7 @@ The Research Scout follows a separate path: a Python CLI reads four public GitHu
 | Browser regression checks | 23 scenarios passed in the documented hardening run | API failure cases used fixtures; see [test methods](tests/README.md). |
 | Physical phone | Owner confirmed navigation, CV download and demo on Samsung A15; fresh opening recorded in [launch evidence](launch-readiness.html) | Device-specific owner observation, not every device/browser. |
 | Analytics | Owner screenshot shows 3 visits and 3 page views for the hostname over the displayed last-24-hours window | Not proof of three distinct people, organic traffic, or project-path totals. |
-| Research Scout | Implementation, build log and seven evaluation cases are available | A successful live Gemini run, grounded report and recording are not recorded yet. Defined evaluations are not passed evaluations. |
+| Research Scout (ChatGPT) | One historical live run with four portfolio reads and two sourced findings; [observed checks](fl-07-chatgpt/EVAL_RESULTS.md) | Not a complete v2 evaluation suite. Controlled conflict, quiet-window and injection tests remain pending. The old video link is unavailable. |
 
 Previous audit counts and timestamps describe their recorded snapshots. They are not an automatic certification of later revisions. The live website includes Cloudflare analytics; serving the same HTML locally retains the beacon. The local preview is not a controlled analytics experiment.
 

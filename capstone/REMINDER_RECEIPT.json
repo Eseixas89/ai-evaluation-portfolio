@@ -1,0 +1,15 @@
+{
+  "record_type": "sanitized_automation_creation_receipt",
+  "recorded_on": "2026-12-09",
+  "provider": "ChatGPT Automations",
+  "success": true,
+  "title": "Atualizar caso Research Scout",
+  "is_enabled": true,
+  "schedule_status": "active",
+  "timing_mode": "flexible_schedule",
+  "timezone": "America/Sao_Paulo",
+  "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Sao_Paulo:20261210T150000\nEND:VEVENT",
+  "next_run_time": "2026-12-10T15:00:00-03:00",
+  "updated_at": "2026-12-09T14:48:17.293294+00:00",
+  "description": "Reminder to add the Research Scout reliability evaluation case using NEXT_CASE.md. Private task identifiers omitted. This records scheduling, not task execution."
+}

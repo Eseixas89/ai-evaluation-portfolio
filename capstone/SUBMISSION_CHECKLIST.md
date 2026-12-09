@@ -1,6 +1,6 @@
 # FL-09 / FL-10 — submission checklist
 
-This is a preparation checklist, not a portal receipt or completed hours log. Prepared on 18 October 2026 from the supplied assignment screenshot and the repository evidence.
+This is a preparation checklist, not a portal receipt or completed hours log. Updated 9 December 2026 from the live portal and repository. Completion showed 23/5 assignments and one accepted capstone still required.
 
 ## FL-09 — Documentation and demo
 
@@ -9,7 +9,7 @@ This is a preparation checklist, not a portal receipt or completed hours log. Pr
 - [x] README discloses AI involvement and distinguishes the website from the agent.
 - [x] Recording guide covers a real run, narration, design choice and limitation.
 - [ ] Eduardo follows the setup and confirms it is reproducible in his recording environment.
-- [ ] Run the real research agent and inspect its generated report and sources.
+- [x] Historical ChatGPT research run and scoped evaluation observations are available in fl-07-chatgpt/. A fresh recorded run is still needed.
 - [ ] Record the 3–5 minute live end-to-end demonstration, with no slides and the design choice/limitation explained on camera.
 - [ ] Upload the real recording and verify reviewer access.
 - [ ] Add its actual URL to the package index.
@@ -19,7 +19,7 @@ This is a preparation checklist, not a portal receipt or completed hours log. Pr
 **Deliverable links, when the video exists:**
 
 - https://github.com/Eseixas89/ai-evaluation-portfolio/blob/main/README.md
-- The real reviewer-accessible video URL. No URL has been supplied yet.
+- A new reviewer-accessible video URL. The earlier FL-07 Drive link is unavailable and must not be resubmitted.
 - Optional supporting package: https://github.com/Eseixas89/ai-evaluation-portfolio/tree/main/capstone
 
 ## FL-10 — Final package, retrospective and capstone
@@ -44,3 +44,7 @@ The badge timing exception in the earlier task is documented in the [launch reco
 ## Explicação rápida em português
 
 Os textos e o índice estão preparados. Isso ainda não conclui a tarefa: o vídeo precisa mostrar uma execução real, as horas precisam ser preenchidas no portal, e a publicação/postagem/revisão final precisam de links ou confirmação reais. Leia a retrospectiva e adapte as frases à sua experiência antes de entregar. O roteiro ajuda na gravação; ele não substitui o vídeo.
+
+## Separate capstone — Send the Link
+
+See [NEXT_CASE.md](NEXT_CASE.md). This capstone asks for a concrete maintenance note, named next case, reminder evidence and preserved build context. Its portal brief differs from FL-09/FL-10; submission and acceptance are separate states. No hours or accepted status should be invented.
