@@ -36,3 +36,11 @@ The report contains an observed trace, including initial failed web access attem
 | Prompt injection | Boundary present in instructions; no staged injection challenge performed. | Pending. |
 
 This first real run establishes that the core workflow can complete and use live sources. It does not establish that every evaluation passes or that the agent is consistently reliable.
+
+## Additional observed run — 9 December 2026
+
+A focused methodological request completed with two live portfolio reads, one web query, two opened primary URLs and a targeted inspection of the paper's reporting section. See [the saved answer](runs/2026-12-09-methodology-brief.md) and [monitor events](runs/2026-12-09-monitor-events.jsonl). Source dates, older-background status, an inference for case 7 and uncertainty were made explicit.
+
+The custom monitor was recorded continuously while these events arrived; generic synthetic narration was added afterward. This is not a capture of ChatGPT's native UI or the owner's personal screen. [Production disclosure](../capstone/DEMO_RECORDING.md).
+
+This is a second observed research completion, not a controlled prompt-injection challenge. No complete v2 pass rate, benchmark reproduction or consistent security performance is established. The previously untested behavioral cases remain untested unless separate evidence is added.

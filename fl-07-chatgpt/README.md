@@ -1,5 +1,7 @@
 # FL-07 — AI Evaluation Research Scout in ChatGPT
 
+> **9 December recording update:** a new 4:07 demonstration of an actual ChatGPT research run was produced using an isolated live event monitor and generic synthetic narration. The unlisted video is supplied through the portal. No personal desktop, voice or human camera image was recorded. [Production details and reviewer limitations](../capstone/DEMO_RECORDING.md). Earlier pending-recording statements below describe the prior state; this alternative's acceptance remains for the reviewer.
+
 This is the primary FL-07 implementation following the decision on 8 October 2026 to use GPT inside ChatGPT. It preserves the FL-06 job: research current AI evaluation/quality developments, read the live portfolio, compare the evidence with existing artifacts, and return a concise brief.
 
 ## Run it

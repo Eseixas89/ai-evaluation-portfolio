@@ -1,5 +1,7 @@
 # Show It / Tell the Story — FL-09 and FL-10
 
+> **9 December recording update:** a new 4:07 demonstration of an actual ChatGPT research run was produced using an isolated live event monitor and generic synthetic narration. The unlisted video is supplied through the portal. No personal desktop, voice or human camera image was recorded. [Production details and reviewer limitations](DEMO_RECORDING.md). Earlier pending-recording statements below describe the prior state; this alternative's acceptance remains for the reviewer.
+
 **Eduardo Seixas · General AI Fluency · Updated 9 December 2026**
 
 This is the package index for the artifacts available in this repository. It is not a final sign-off. Video, personal reflection approval, portal hours, FlyRank-domain publication, public post and final review are still unconfirmed.
