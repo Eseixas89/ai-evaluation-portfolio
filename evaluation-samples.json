@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "created": "2026-12-13",
+  "provenance": "AI-assisted constructed portfolio demonstrations; no client data; independent human review not recorded; illustrative scores, not benchmark results",
+  "cases": [
+    {
+      "id": "chemistry-dilution",
+      "stock_mol_L": 1,
+      "final_mol_L": 0.1,
+      "final_volume_mL": 250,
+      "expected_stock_mL": 25,
+      "rubric": [
+        "stock calculation",
+        "final volume",
+        "units",
+        "justification"
+      ],
+      "scores": {
+        "A": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "B": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "critical_failures": [
+        "incorrect stock volume"
+      ]
+    },
+    {
+      "id": "portuguese-instructions",
+      "source": "A training workshop is planned for 20 teachers. It is scheduled for Thursday at 14:00. Attendance will be confirmed after registration closes. No learning outcomes have been measured yet.",
+      "bullets_A": [
+        "A oficina capacitou 20 professores com sucesso.",
+        "O encontro será na quinta-feira às 14h.",
+        "Todos os participantes já confirmaram presença.",
+        "Os alunos melhoraram suas notas após a formação."
+      ],
+      "bullets_B": [
+        "A oficina está prevista para 20 professores.",
+        "O encontro está marcado para quinta-feira, às 14h.",
+        "Presenças serão confirmadas após inscrições; resultados de aprendizagem ainda não foram medidos."
+      ],
+      "rubric": [
+        "structure",
+        "faithfulness",
+        "uncertainty",
+        "Portuguese and word limit"
+      ],
+      "scores": {
+        "A": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "B": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "word_count_rule": "split whitespace, exclude bullet markers",
+      "counts_A": [
+        7,
+        7,
+        6,
+        8
+      ],
+      "counts_B": [
+        7,
+        8,
+        12
+      ]
+    }
+  ]
+}
